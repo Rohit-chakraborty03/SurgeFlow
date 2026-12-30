@@ -1,0 +1,10 @@
+seed,policy,total_orders,delivered,deferred_hazard,deferred_cold,pending_at_end,p95_c2d_min,on_time_quoted_all_pct,on_time_15min_all_pct,avg_rider_idle_wait_min,cold_breach_pct,mean_detour_km,flooded_route_violations,refusal_penalties,p99_solve_ms
+1000,greedy_unblocked,141,141,0,0,0,61.978,13.48,31.21,12.18,37.04,0.0,0,8,0.0
+1000,greedy_flood_block,141,141,0,0,0,61.978,13.48,31.21,12.18,37.04,0.0,0,8,0.0
+1000,surgeflow,141,139,0,2,0,72.628,22.7,17.02,0.176,76.92,0.0,0,0,48.99
+1001,greedy_unblocked,134,134,0,0,0,57.198,18.66,33.58,7.785,40.74,0.0,0,11,0.0
+1001,greedy_flood_block,134,134,0,0,0,57.198,18.66,33.58,7.785,40.74,0.0,0,11,0.0
+1001,surgeflow,134,132,0,2,0,62.717,28.36,20.9,0.156,65.38,0.0,0,0,57.29
+1002,greedy_unblocked,154,154,0,0,0,57.81,17.53,37.01,10.003,42.37,0.0,2,4,0.0
+1002,greedy_flood_block,154,154,0,0,0,57.81,17.53,37.01,9.998,42.37,1.435,0,4,0.0
+1002,surgeflow,154,153,0,1,0,63.738,26.62,23.38,0.271,65.52,0.0,0,0,48.0

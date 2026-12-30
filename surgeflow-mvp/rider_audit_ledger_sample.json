@@ -1,0 +1,108 @@
+{
+  "total_refusals_in_seed": 8,
+  "assertion_failures": 0,
+  "sample_events": [
+    {
+      "event": "ASSIGNMENT_OFFERED",
+      "t_min": 24.0,
+      "rider_id": 7,
+      "order_id": 54,
+      "eligibility_score": 1.0
+    },
+    {
+      "event": "UNSAFE_FLAGGED",
+      "t_min": 24.0,
+      "rider_id": 7,
+      "order_id": 54,
+      "reason_code": "WATERLOGGED_MICRO_LANE"
+    },
+    {
+      "event": "REFUSAL_ACCEPTED",
+      "t_min": 24.0,
+      "rider_id": 7,
+      "penalty_applied": 0.0,
+      "acceptance_rate_delta": 0.0
+    },
+    {
+      "event": "ORDER_REQUEUED",
+      "t_min": 24.0,
+      "order_id": 54,
+      "new_status": "PENDING_WAVE",
+      "target_wave_id": 50
+    },
+    {
+      "event": "NEXT_WAVE_ELIGIBILITY",
+      "t_min": 24.0,
+      "rider_id": 7,
+      "eligibility_score_after": 1.0
+    },
+    {
+      "event": "ASSIGNMENT_OFFERED",
+      "t_min": 40.0,
+      "rider_id": 1,
+      "order_id": 96,
+      "eligibility_score": 1.0
+    },
+    {
+      "event": "UNSAFE_FLAGGED",
+      "t_min": 40.0,
+      "rider_id": 1,
+      "order_id": 96,
+      "reason_code": "WATERLOGGED_MICRO_LANE"
+    },
+    {
+      "event": "REFUSAL_ACCEPTED",
+      "t_min": 40.0,
+      "rider_id": 1,
+      "penalty_applied": 0.0,
+      "acceptance_rate_delta": 0.0
+    },
+    {
+      "event": "ORDER_REQUEUED",
+      "t_min": 40.0,
+      "order_id": 96,
+      "new_status": "PENDING_WAVE",
+      "target_wave_id": 82
+    },
+    {
+      "event": "NEXT_WAVE_ELIGIBILITY",
+      "t_min": 40.0,
+      "rider_id": 1,
+      "eligibility_score_after": 1.0
+    },
+    {
+      "event": "ASSIGNMENT_OFFERED",
+      "t_min": 52.5,
+      "rider_id": 9,
+      "order_id": 37,
+      "eligibility_score": 1.0
+    },
+    {
+      "event": "UNSAFE_FLAGGED",
+      "t_min": 52.5,
+      "rider_id": 9,
+      "order_id": 37,
+      "reason_code": "WATERLOGGED_MICRO_LANE"
+    },
+    {
+      "event": "REFUSAL_ACCEPTED",
+      "t_min": 52.5,
+      "rider_id": 9,
+      "penalty_applied": 0.0,
+      "acceptance_rate_delta": 0.0
+    },
+    {
+      "event": "ORDER_REQUEUED",
+      "t_min": 52.5,
+      "order_id": 37,
+      "new_status": "PENDING_WAVE",
+      "target_wave_id": 107
+    },
+    {
+      "event": "NEXT_WAVE_ELIGIBILITY",
+      "t_min": 52.5,
+      "rider_id": 9,
+      "eligibility_score_after": 1.0
+    }
+  ]
+}

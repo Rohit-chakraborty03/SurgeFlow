@@ -1,0 +1,110 @@
+{
+  "calibration": {
+    "target_median_min": 13.02,
+    "unfitted_median_min": 9.76,
+    "fitted_extra_delay_min": 3.17
+  },
+  "dry_average": {
+    "turned_away_pct": 0.0,
+    "median_c2d_min": 13.06,
+    "p95_c2d_min": 19.38,
+    "within_10min_pct": 14.62,
+    "within_15min_pct": 71.14,
+    "distance_km": 1.18,
+    "pick_pack_incl_queue_min": 2.52,
+    "wait_for_rider_min": 0.21,
+    "at_store_min": 4.16,
+    "ride_min": 4.43,
+    "doorstep_min": 2.07,
+    "return_min": 4.58,
+    "rider_cycle_min": 15.25
+  },
+  "dry_peak": {
+    "turned_away_pct": 5.07,
+    "median_c2d_min": 20.18,
+    "p95_c2d_min": 29.13,
+    "within_10min_pct": 3.44,
+    "within_15min_pct": 22.32,
+    "distance_km": 1.18,
+    "pick_pack_incl_queue_min": 2.54,
+    "wait_for_rider_min": 6.82,
+    "at_store_min": 4.17,
+    "ride_min": 4.41,
+    "doorstep_min": 2.06,
+    "return_min": 4.55,
+    "rider_cycle_min": 15.19
+  },
+  "monsoon_peak": {
+    "turned_away_pct": 39.71,
+    "median_c2d_min": 24.75,
+    "p95_c2d_min": 35.09,
+    "within_10min_pct": 3.64,
+    "within_15min_pct": 18.85,
+    "distance_km": 1.27,
+    "pick_pack_incl_queue_min": 2.52,
+    "wait_for_rider_min": 8.7,
+    "at_store_min": 4.17,
+    "ride_min": 6.04,
+    "doorstep_min": 2.15,
+    "return_min": 6.33,
+    "rider_cycle_min": 18.68
+  },
+  "rider_sensitivity": {
+    "35": {
+      "dry_average": {
+        "median_c2d_min": 18.37,
+        "turned_away_pct": 2.63
+      },
+      "dry_peak": {
+        "median_c2d_min": 24.66,
+        "turned_away_pct": 26.23
+      },
+      "monsoon_peak": {
+        "median_c2d_min": 24.77,
+        "turned_away_pct": 49.55
+      }
+    },
+    "40": {
+      "dry_average": {
+        "median_c2d_min": 13.67,
+        "turned_away_pct": 0.0
+      },
+      "dry_peak": {
+        "median_c2d_min": 23.36,
+        "turned_away_pct": 13.97
+      },
+      "monsoon_peak": {
+        "median_c2d_min": 25.04,
+        "turned_away_pct": 44.65
+      }
+    },
+    "45": {
+      "dry_average": {
+        "median_c2d_min": 13.02,
+        "turned_away_pct": 0.0
+      },
+      "dry_peak": {
+        "median_c2d_min": 20.66,
+        "turned_away_pct": 5.04
+      },
+      "monsoon_peak": {
+        "median_c2d_min": 24.82,
+        "turned_away_pct": 39.68
+      }
+    },
+    "55": {
+      "dry_average": {
+        "median_c2d_min": 12.88,
+        "turned_away_pct": 0.0
+      },
+      "dry_peak": {
+        "median_c2d_min": 13.46,
+        "turned_away_pct": 0.0
+      },
+      "monsoon_peak": {
+        "median_c2d_min": 22.75,
+        "turned_away_pct": 29.17
+      }
+    }
+  }
+}
