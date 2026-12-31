@@ -1,0 +1,320 @@
+{
+  "dry_average": {
+    "baseline": {
+      "turned_away_pct": [
+        0.0,
+        0.0
+      ],
+      "median_c2d_min": [
+        13.06,
+        13.06
+      ],
+      "p95_c2d_min": [
+        19.38,
+        19.38
+      ],
+      "within_15min_pct": [
+        71.14,
+        71.14
+      ],
+      "cold_over_limit_pct": [
+        33.48,
+        57.41
+      ],
+      "same_orders_mean_change_min": [
+        0.0,
+        0.0
+      ]
+    },
+    "spillover_only": {
+      "turned_away_pct": [
+        0.0,
+        0.0
+      ],
+      "median_c2d_min": [
+        12.96,
+        12.96
+      ],
+      "p95_c2d_min": [
+        19.1,
+        19.1
+      ],
+      "within_15min_pct": [
+        72.4,
+        72.4
+      ],
+      "cold_over_limit_pct": [
+        32.12,
+        56.48
+      ],
+      "same_orders_mean_change_min": [
+        -0.11,
+        -0.11
+      ]
+    },
+    "batching_only": {
+      "turned_away_pct": [
+        0.0,
+        0.0
+      ],
+      "median_c2d_min": [
+        13.16,
+        13.34
+      ],
+      "p95_c2d_min": [
+        19.54,
+        20.12
+      ],
+      "within_15min_pct": [
+        68.43,
+        70.42
+      ],
+      "cold_over_limit_pct": [
+        33.73,
+        60.47
+      ],
+      "same_orders_mean_change_min": [
+        0.13,
+        0.39
+      ]
+    },
+    "spillover_and_batching": {
+      "turned_away_pct": [
+        0.0,
+        0.0
+      ],
+      "median_c2d_min": [
+        13.13,
+        13.24
+      ],
+      "p95_c2d_min": [
+        19.37,
+        19.68
+      ],
+      "within_15min_pct": [
+        69.62,
+        70.87
+      ],
+      "cold_over_limit_pct": [
+        33.53,
+        59.82
+      ],
+      "same_orders_mean_change_min": [
+        0.08,
+        0.26
+      ]
+    }
+  },
+  "dry_peak": {
+    "baseline": {
+      "turned_away_pct": [
+        5.07,
+        5.07
+      ],
+      "median_c2d_min": [
+        20.18,
+        20.18
+      ],
+      "p95_c2d_min": [
+        29.13,
+        29.13
+      ],
+      "within_15min_pct": [
+        22.32,
+        22.32
+      ],
+      "cold_over_limit_pct": [
+        80.28,
+        88.99
+      ],
+      "same_orders_mean_change_min": [
+        0.0,
+        0.0
+      ]
+    },
+    "spillover_only": {
+      "turned_away_pct": [
+        4.6,
+        4.6
+      ],
+      "median_c2d_min": [
+        20.11,
+        20.11
+      ],
+      "p95_c2d_min": [
+        28.96,
+        28.96
+      ],
+      "within_15min_pct": [
+        20.52,
+        20.52
+      ],
+      "cold_over_limit_pct": [
+        82.03,
+        90.69
+      ],
+      "same_orders_mean_change_min": [
+        0.01,
+        0.01
+      ]
+    },
+    "batching_only": {
+      "turned_away_pct": [
+        0.67,
+        3.3
+      ],
+      "median_c2d_min": [
+        15.3,
+        19.86
+      ],
+      "p95_c2d_min": [
+        26.97,
+        36.45
+      ],
+      "within_15min_pct": [
+        23.6,
+        47.9
+      ],
+      "cold_over_limit_pct": [
+        51.19,
+        87.87
+      ],
+      "same_orders_mean_change_min": [
+        -3.83,
+        0.58
+      ]
+    },
+    "spillover_and_batching": {
+      "turned_away_pct": [
+        0.39,
+        2.85
+      ],
+      "median_c2d_min": [
+        15.18,
+        19.75
+      ],
+      "p95_c2d_min": [
+        26.1,
+        36.09
+      ],
+      "within_15min_pct": [
+        22.47,
+        48.86
+      ],
+      "cold_over_limit_pct": [
+        49.93,
+        89.02
+      ],
+      "same_orders_mean_change_min": [
+        -4.06,
+        0.49
+      ]
+    }
+  },
+  "monsoon_peak": {
+    "baseline": {
+      "turned_away_pct": [
+        39.71,
+        39.71
+      ],
+      "median_c2d_min": [
+        24.75,
+        24.75
+      ],
+      "p95_c2d_min": [
+        35.09,
+        35.09
+      ],
+      "within_15min_pct": [
+        18.85,
+        18.85
+      ],
+      "cold_over_limit_pct": [
+        81.97,
+        88.74
+      ],
+      "same_orders_mean_change_min": [
+        0.0,
+        0.0
+      ]
+    },
+    "spillover_only": {
+      "turned_away_pct": [
+        35.86,
+        35.86
+      ],
+      "median_c2d_min": [
+        24.43,
+        24.43
+      ],
+      "p95_c2d_min": [
+        34.62,
+        34.62
+      ],
+      "within_15min_pct": [
+        17.18,
+        17.18
+      ],
+      "cold_over_limit_pct": [
+        83.94,
+        90.36
+      ],
+      "same_orders_mean_change_min": [
+        -0.2,
+        -0.2
+      ]
+    },
+    "batching_only": {
+      "turned_away_pct": [
+        33.52,
+        37.58
+      ],
+      "median_c2d_min": [
+        23.49,
+        25.59
+      ],
+      "p95_c2d_min": [
+        36.78,
+        44.08
+      ],
+      "within_15min_pct": [
+        17.54,
+        23.89
+      ],
+      "cold_over_limit_pct": [
+        77.89,
+        90.13
+      ],
+      "same_orders_mean_change_min": [
+        -0.71,
+        1.74
+      ]
+    },
+    "spillover_and_batching": {
+      "turned_away_pct": [
+        30.08,
+        34.31
+      ],
+      "median_c2d_min": [
+        23.25,
+        25.2
+      ],
+      "p95_c2d_min": [
+        36.38,
+        43.61
+      ],
+      "within_15min_pct": [
+        15.97,
+        22.55
+      ],
+      "cold_over_limit_pct": [
+        78.79,
+        91.17
+      ],
+      "same_orders_mean_change_min": [
+        -0.9,
+        1.48
+      ]
+    }
+  }
+}
