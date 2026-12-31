@@ -49,13 +49,6 @@
       "lon": 72.8472,
       "radius_m": 220.0,
       "source": "Free Press Journal (2025-07-25) / BMC Advisory"
-    },
-    {
-      "name": "Andheri Subway",
-      "lat": 19.1192854,
-      "lon": 72.8469802,
-      "radius_m": 200.0,
-      "source": "urban-flood-ml/docs/web/mumbai/hotspots.geojson"
     }
   ],
   "flood_ml_meta": {
@@ -69,7 +62,7 @@
       "Flood events are the dated satellite events we have (2017, 2019, 2019, 2020, 2021) \u2014 a small set, not every flood."
     ]
   },
-  "flood_prone_edge_count": 747,
+  "flood_prone_edge_count": 719,
   "total_edge_count": 4619,
   "edges": [
     {
@@ -2996,7 +2989,7 @@
           0.709
         ]
       ],
-      "flood_prone": true
+      "flood_prone": false
     },
     {
       "u": 621273334,
@@ -3040,7 +3033,7 @@
           0.709
         ]
       ],
-      "flood_prone": true
+      "flood_prone": false
     },
     {
       "u": 621284868,
@@ -3744,7 +3737,7 @@
           0.709
         ]
       ],
-      "flood_prone": true
+      "flood_prone": false
     },
     {
       "u": 623880468,
@@ -3766,7 +3759,7 @@
           0.709
         ]
       ],
-      "flood_prone": true
+      "flood_prone": false
     },
     {
       "u": 623881367,
@@ -6032,7 +6025,7 @@
           0.709
         ]
       ],
-      "flood_prone": true
+      "flood_prone": false
     },
     {
       "u": 865063296,
@@ -6538,7 +6531,7 @@
           0.709
         ]
       ],
-      "flood_prone": true
+      "flood_prone": false
     },
     {
       "u": 867002869,
@@ -17494,7 +17487,7 @@
           0.709
         ]
       ],
-      "flood_prone": true
+      "flood_prone": false
     },
     {
       "u": 1640273641,
@@ -17516,7 +17509,7 @@
           0.709
         ]
       ],
-      "flood_prone": true
+      "flood_prone": false
     },
     {
       "u": 1640273643,
@@ -17538,7 +17531,7 @@
           0.709
         ]
       ],
-      "flood_prone": true
+      "flood_prone": false
     },
     {
       "u": 1640273643,
@@ -17560,7 +17553,7 @@
           0.709
         ]
       ],
-      "flood_prone": true
+      "flood_prone": false
     },
     {
       "u": 1640273643,
@@ -17582,7 +17575,7 @@
           0.394
         ]
       ],
-      "flood_prone": true
+      "flood_prone": false
     },
     {
       "u": 1646746589,
@@ -27020,7 +27013,7 @@
           0.709
         ]
       ],
-      "flood_prone": true
+      "flood_prone": false
     },
     {
       "u": 1936499559,
@@ -37382,7 +37375,7 @@
           0.709
         ]
       ],
-      "flood_prone": true
+      "flood_prone": false
     },
     {
       "u": 2242610377,
@@ -37404,7 +37397,7 @@
           0.709
         ]
       ],
-      "flood_prone": true
+      "flood_prone": false
     },
     {
       "u": 2242610378,
@@ -37426,7 +37419,7 @@
           0.709
         ]
       ],
-      "flood_prone": true
+      "flood_prone": false
     },
     {
       "u": 2242610387,
@@ -42354,7 +42347,7 @@
           0.394
         ]
       ],
-      "flood_prone": true
+      "flood_prone": false
     },
     {
       "u": 3878367738,
@@ -42376,7 +42369,7 @@
           0.394
         ]
       ],
-      "flood_prone": true
+      "flood_prone": false
     },
     {
       "u": 3878367744,
@@ -42398,7 +42391,7 @@
           0.394
         ]
       ],
-      "flood_prone": true
+      "flood_prone": false
     },
     {
       "u": 3878367744,
@@ -42420,7 +42413,7 @@
           0.709
         ]
       ],
-      "flood_prone": true
+      "flood_prone": false
     },
     {
       "u": 3878413319,
@@ -51836,7 +51829,7 @@
           0.709
         ]
       ],
-      "flood_prone": true
+      "flood_prone": false
     },
     {
       "u": 6430488669,
@@ -52320,7 +52313,7 @@
           0.709
         ]
       ],
-      "flood_prone": true
+      "flood_prone": false
     },
     {
       "u": 6438640687,
@@ -52342,7 +52335,7 @@
           0.709
         ]
       ],
-      "flood_prone": true
+      "flood_prone": false
     },
     {
       "u": 6490870613,
@@ -53178,7 +53171,7 @@
           0.394
         ]
       ],
-      "flood_prone": true
+      "flood_prone": false
     },
     {
       "u": 6554337249,
@@ -72010,7 +72003,7 @@
           0.394
         ]
       ],
-      "flood_prone": true
+      "flood_prone": false
     },
     {
       "u": 11025358315,
@@ -76432,7 +76425,7 @@
           0.709
         ]
       ],
-      "flood_prone": true
+      "flood_prone": false
     },
     {
       "u": 12293400482,
@@ -76454,7 +76447,7 @@
           0.709
         ]
       ],
-      "flood_prone": true
+      "flood_prone": false
     },
     {
       "u": 12293400482,
@@ -76476,7 +76469,7 @@
           0.709
         ]
       ],
-      "flood_prone": true
+      "flood_prone": false
     },
     {
       "u": 12293414015,
@@ -89346,7 +89339,7 @@
           0.394
         ]
       ],
-      "flood_prone": true
+      "flood_prone": false
     },
     {
       "u": 13638265004,

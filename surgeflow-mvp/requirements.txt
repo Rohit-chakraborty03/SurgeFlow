@@ -3,3 +3,8 @@ pandas
 networkx
 scipy
 matplotlib
+simpy
+osmnx
+ortools
+requests
+scikit-learn

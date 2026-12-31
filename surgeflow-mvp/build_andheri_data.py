@@ -255,9 +255,18 @@ def load_mumbai_flood_assets() -> Tuple[List[Dict[str, Any]], Optional[cKDTree],
         h for h in hotspots
         if haversine_m(CENTER_LAT, CENTER_LON, h["lat"], h["lon"]) <= (RADIUS_M + 400)
     ]
+    def base_name(name: str) -> str:
+        return name.split("(", 1)[0].strip().lower()
+
     deduped: List[Dict[str, Any]] = []
     for h in in_area:
-        if not any(haversine_m(h["lat"], h["lon"], d["lat"], d["lon"]) < 50.0 for d in deduped):
+        h_name = base_name(h["name"])
+        is_dup = any(
+            haversine_m(h["lat"], h["lon"], d["lat"], d["lon"]) < 50.0
+            or (h_name and h_name == base_name(d["name"]))
+            for d in deduped
+        )
+        if not is_dup:
             deduped.append(h)
 
     print(f"      Active hotspots near Andheri West: {len(deduped)} (total Mumbai geojson: {len(hotspots)-1})")
@@ -274,17 +283,12 @@ def extract_instacart_baskets() -> Dict[str, Any]:
         raw_dir / "products.csv",
         raw_dir / "order_products__train.csv",
     ]
-    if not all(p.exists() for p in req_files):
-        print("[5/5] WARNING: raw_instacart CSVs missing; using provisional basket mix.")
-        return {
-            "source": "PROVISIONAL_ADD_INSTACART_CSVS",
-            "orders_analyzed": 0,
-            "frozen_basket_share": 0.28,
-            "chilled_only_basket_share": 0.42,
-            "ambient_only_basket_share": 0.30,
-            "qcom_basket_item_counts": [1, 2, 3, 4, 5, 6, 7, 8],
-            "qcom_basket_item_probs": [0.10, 0.14, 0.16, 0.16, 0.14, 0.12, 0.10, 0.08],
-        }
+    missing = [str(p) for p in req_files if not p.exists()]
+    if missing:
+        raise FileNotFoundError(
+            f"Missing real Instacart CSV file(s): {', '.join(missing)}. "
+            "Synthetic fallback disabled."
+        )
 
     print("[5/5] Computing real grocery basket composition from Instacart...")
     depts = pd.read_csv(raw_dir / "departments.csv")
